@@ -1,0 +1,49 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: enterprise-ai-platform
+  servlet:
+      multipart:
+          max-file-size: 10MB
+          max-request-size: 12MB
+  datasource:
+    url: jdbc:postgresql://localhost:5432/enterprise_ai
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+
+  flyway:
+    enabled: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+app:
+  document:
+      storage-path : ./data/documents
+  jwt:
+      expiration-ms: 900000
+      secret: ${JWT_SECRET}
+  ai:
+    ollama:
+      base-url: ${OLLAMA_BASE_URL:http://localhost:11434}
+      chat-model: ${OLLAMA_CHAT_MODEL:qwen3:1.7b}
+      embedding-model: ${OLLAMA_EMBEDDING_MODEL:nomic-embed-text}
+      timeout-seconds: 120
+    reranking:
+      enabled: true
+      candidate-multiplier: 3
+      minimum-candidates: 10
+
+# $bytes = New-Object byte[] 32
+# [Security.Cryptography.RandomNumberGenerator]::Create().GetBytes($bytes)
+# $env:JWT_SECRET = [Convert]::ToBase64String($bytes)
