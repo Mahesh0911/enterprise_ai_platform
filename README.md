@@ -219,11 +219,11 @@ Add screenshots of your implemented application here.
 
 | Dashboard                | Document Management      |
 | ------------------------ | ------------------------ |
-| Add dashboard screenshot | Add documents screenshot |
+|<img width="1920" height="912" alt="image" src="https://github.com/user-attachments/assets/df3c5501-318a-4196-88b9-950d9a9a7e33" /> | <img width="1907" height="906" alt="image" src="https://github.com/user-attachments/assets/814d5318-b482-4e10-b183-8e4fda19b222" />|
 
 | AI Chat             | Source Citations         |
 | ------------------- | ------------------------ |
-| Add chat screenshot | Add citations screenshot |
+| <img width="1907" height="911" alt="image" src="https://github.com/user-attachments/assets/ac037ebe-ddfd-40a9-8bcb-08ad00f9d4a4" />| <img width="1912" height="911" alt="image" src="https://github.com/user-attachments/assets/677bc71c-a3df-437c-b7ea-c078b579ef42" />|
 
 ## 🔮 Future Enhancements
 
