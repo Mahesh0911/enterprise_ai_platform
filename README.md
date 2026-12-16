@@ -1,16 +1,16 @@
 # 🚀 Enterprise AI Knowledge Management Platform
 
-\<p align="center">
-&#x20; \*\*An AI-powered knowledge management platform that transforms documents into searchable knowledge using Retrieval-Augmented Generation (RAG).\*\*
-\</p>
+<p align="center">
+  <strong>An AI-powered knowledge management platform that transforms documents into searchable knowledge using Retrieval-Augmented Generation (RAG).</strong>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Java-21-orange?style=for-the-badge&logo=openjdk](https://img.shields.io/badge/Java-21-orange?style=for-the-badge\&logo=openjdk)" />
-&#x20; \<img src="[https://img.shields.io/badge/Spring%20Boot-Backend-6DB33F?style=for-the-badge&logo=springboot](https://img.shields.io/badge/Spring%20Boot-Backend-6DB33F?style=for-the-badge\&logo=springboot)" />
-&#x20; \<img src="[https://img.shields.io/badge/React-TypeScript-61DAFB?style=for-the-badge&logo=react](https://img.shields.io/badge/React-TypeScript-61DAFB?style=for-the-badge\&logo=react)" />
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-pgvector-4169E1?style=for-the-badge&logo=postgresql](https://img.shields.io/badge/PostgreSQL-pgvector-4169E1?style=for-the-badge\&logo=postgresql)" />
-&#x20; \<img src="[https://img.shields.io/badge/Ollama-Local%20LLM-black?style=for-the-badge](https://img.shields.io/badge/Ollama-Local%20LLM-black?style=for-the-badge)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-21-orange?style=for-the-badge&logo=openjdk" alt="Java 21" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-Backend-6DB33F?style=for-the-badge&logo=springboot" alt="Spring Boot Backend" />
+  <img src="https://img.shields.io/badge/React-TypeScript-61DAFB?style=for-the-badge&logo=react" alt="React TypeScript" />
+  <img src="https://img.shields.io/badge/PostgreSQL-pgvector-4169E1?style=for-the-badge&logo=postgresql" alt="PostgreSQL pgvector" />
+  <img src="https://img.shields.io/badge/Ollama-Local%20LLM-black?style=for-the-badge" alt="Ollama Local LLM" />
+</p>
 
 ---
 
@@ -247,6 +247,10 @@ Potential improvements for future development:
 
 ---
 
-\<p align="center">   \*\*Built with Java, Spring Boot, React, PostgreSQL, and AI.\*\* \</p>
+<p align="center">
+  <strong>Built with Java, Spring Boot, React, PostgreSQL, and AI.</strong>
+</p>
 
-\<p align="center">   ⭐ If you find this project interesting, consider giving it a star! \</p>
+<p align="center">
+  ⭐ If you find this project interesting, consider giving it a star!
+</p>
